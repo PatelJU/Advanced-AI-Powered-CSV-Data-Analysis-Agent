@@ -1,0 +1,10 @@
+streamlit
+pandas
+scikit-learn
+plotly
+llama-cpp-python
+langchain
+numpy
+matplotlib
+streamlit-chat
+ipykernel
